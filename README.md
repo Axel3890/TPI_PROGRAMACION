@@ -2,7 +2,11 @@
 
 Trabajo Práctico Integrador de Programación 4.
 
-Repositorio público de GitHub: pendiente de publicación.  
+Repositorio público de GitHub: pendiente de publicación.
+
+Enlace al video: [TPI PROGRAMACION](https://drive.google.com/file/d/1QuL2C3Pi-5fq8UeIHG_LEyTjdsyxdLmz/view?usp=drive_link)
+
+Enlace al Github: [Github](https://github.com/Axel3890/TPI_PROGRAMACION)
 
 ## Requisitos
 
